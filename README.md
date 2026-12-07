@@ -28,7 +28,7 @@ You'll need an ActivityInfo account to use this extension.
 ## Installation
 
 ```bash
-pip install git+https://github.com/okfn/ckanext-activityinfo@0.1.0#egg=ckanext-activityinfo
+pip install git+https://github.com/okfn/ckanext-activityinfo@0.2.6#egg=ckanext-activityinfo
 ```
 
 Also, add `activityinfo` to the `ckan.plugins` setting in your CKAN config file.  

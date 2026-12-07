@@ -1,3 +1,7 @@
+# 0.2.6 2026-12-07
+
+Support CKAN 2.12 and drop CKAN 2.10 [#33](https://github.com/okfn/ckanext-activityinfo/pull/33)
+
 # 0.2.5 2026-07-28
 
 Fix for key fields in reference forms
