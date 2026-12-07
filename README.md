@@ -1,5 +1,5 @@
-[![Tests CKAN 2.10](https://github.com/okfn/ckanext-activityinfo/workflows/CKAN%202.10%20Tests/badge.svg)](https://github.com/okfn/ckanext-activityinfo/actions)
 [![Tests CKAN 2.11](https://github.com/okfn/ckanext-activityinfo/workflows/CKAN%202.11%20Tests/badge.svg)](https://github.com/okfn/ckanext-activityinfo/actions)
+[![Tests CKAN 2.12](https://github.com/okfn/ckanext-activityinfo/workflows/CKAN%202.12%20Tests/badge.svg)](https://github.com/okfn/ckanext-activityinfo/actions)
 
 # ActivityInfo
 
@@ -15,11 +15,11 @@ A CKAN extension to connecto to your ActivityInfo account with your CKAN instanc
 
 ## Compatibility with core CKAN versions
 
-| CKAN version    | Compatible?   |
-| --------------- | ------------- |
-| 2.9 and earlier | not tested    |
-| 2.10            | yes           |
-| 2.11            | yes           |
+| CKAN version     | Compatible? |
+| ---------------- | ----------- |
+| 2.10 and earlier | no          |
+| 2.11             | yes         |
+| 2.12             | yes         |
 
 ## Requirements
 
